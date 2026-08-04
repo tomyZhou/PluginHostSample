@@ -1,0 +1,6 @@
+<manifest package="com.cocosplugin" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="35"/>
+  <application android:label="CocosPlugin">
+    <!-- 插件内部可以声明组件，但本示例通过接口暴露 View，不依赖这些声明 -->
+  </application>
+</manifest>
